@@ -64,17 +64,13 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Healee provides a patient access solution that helps healthcare organizations manage complex provider schedules, streamline patient intake, triage, and communication. Their AI‑powered scheduling tools integrate with EHR systems, offering features like virtual care coordination, resource optimization, and value‑based care analytics. Healee serves hospitals, clinics, and health systems aiming to improve patient experience and operational efficiency.
+Healee provides a patient access platform that helps healthcare organizations manage complex provider schedules, streamline patient intake, triage, and communication. Their AI‑powered scheduling tools integrate with electronic health records, offering features such as appointment booking, care coordination, and white‑label solutions for hospitals and clinics. The solution aims to improve patient engagement, reduce administrative burden, and increase profitability for health systems.
 
-**Areas:** Patient Access · Healthcare · Scheduling · Care Coordination · Telehealth · Analytics · Payments
+**Areas:** Healthcare · Scheduling · Patient-Access · AI · Platform
 
 ## Healee on APIs.io
 
 Everything profiled for Healee is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/healee/](https://apis.io/providers/healee/)** — or go straight to one of the APIs or properties below.
-
-### APIs (1)
-
-- [Healee API](https://apis.io/apis/healee/healee-api/) — Healee provides a patient access solution with API documented at developer portal. No machine‑readable contract discovered.
 
 ### Published properties
 
@@ -99,25 +95,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 14.2** — emerging · rubric 0.30.0 · scored 2026-12-03
+**Kin Score 13.3** — emerging · rubric 0.30.0 · scored 2026-12-03
 
 | Facet | Score |
 |---|---|
-| Discoverability | 57.1 |
+| Discoverability | 48.2 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
 | Operational transparency | 0.0 |
 | Developer ergonomics | 21.4 |
 | Access clarity | 25.5 |
 
-**Agent readiness 3.0** — human-only
+**Agent readiness 0.0** — human-only
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | — |
 | Agentic Access | — |
 | Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| MCP Server | — |
 | Auth Clarity | — |
 | Idempotency | — |
 | Error Semantics | — |
@@ -141,7 +137,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Markdown Negotiation | na |
 | Unattended Agent Grants | na |
 
-**Regulatory alignment 6.3** — Health
+**Regulatory alignment 5.9** — Health
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/healee/](https://apis.io/providers/healee/).
 
